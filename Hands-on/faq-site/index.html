@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bob FAQ - よくある質問</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="https://www.ibm.com/products/bob" target="_blank" rel="noopener noreferrer" class="logo-link">
+                    <img src="bob.svg" alt="Bob Logo" class="logo">
+                </a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="ダークモード切替">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            <h1>Bob FAQ</h1>
+            <p class="subtitle">よくある質問</p>
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    placeholder="質問を検索..." 
+                    aria-label="FAQ検索"
+                >
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="faq-container"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bob FAQ</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
